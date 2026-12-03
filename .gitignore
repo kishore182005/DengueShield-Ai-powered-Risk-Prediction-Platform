@@ -1,0 +1,45 @@
+# Dependencies
+node_modules/
+**/node_modules/
+
+# Maven / Java Build
+target/
+**/target/
+*.class
+*.jar
+*.war
+*.ear
+
+# Python / AI Service
+__pycache__/
+**/__pycache__/
+*.py[cod]
+*$py.class
+venv/
+.venv/
+**/venv/
+**/.venv/
+ai-service/uploads/*
+!ai-service/uploads/.gitkeep
+
+# Frontend Build output
+dist/
+**/dist/
+dev-dist/
+**/dev-dist/
+.vite/
+**/vite/.vite
+
+# IDE & OS files
+.vscode/
+.idea/
+*.swp
+*.swo
+.DS_Store
+Thumbs.db
+Desktop.ini
+
+# Environment variables & secrets
+.env
+*.env
+!.env.example
